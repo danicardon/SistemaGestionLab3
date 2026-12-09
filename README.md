@@ -123,7 +123,7 @@ El proyecto cuenta con una arquitectura inicial de escritorio, formularios funci
 ## Autor
 
 **Daniel Cardon**  
-GitHub: [@danicardon](https://github.com/danicardon)
+GitHub: [@danicardon](https://github.com/danicardon), [@TomasGervasoni](https://github.com/TomasGervasoni)   
 
 ## Texto sugerido para el CV
 
